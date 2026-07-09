@@ -2,6 +2,47 @@
 
 ---
 
+## 2026-07-09
+
+**Route:** Toronto (YYZ) → Tokyo (NRT or HND)
+**Trip:** Round trip · Depart 2027-03-13 · Return 2027-03-28
+**Passengers:** 4 adults, 1 child
+**Currency:** CAD
+**Source:** SerpAPI Google Flights (stops=1 nonstop query + stops=2 one-or-fewer-stop query, NRT + HND)
+
+---
+
+### Best Direct Flight
+
+**Air Canada** · YYZ → NRT (nonstop) · AC 9 · Boeing 777
+Depart 2027-03-13 13:00 → Arrive 2027-03-14 16:30 · 13h 30min
+**Total for 5 passengers: CAD 11,618**
+
+---
+
+### Top 3 Direct Flights (ranked by price)
+
+| # | Airline | Flight | Route | Duration | Total (5 pax) |
+|---|---------|--------|-------|----------|--------------|
+| 1 | Air Canada | AC 9 | YYZ → NRT (nonstop) | 13h 30min | CAD 11,618 |
+| 2 | Air Canada | AC 1 | YYZ → HND (nonstop) | 14h 10min | CAD 12,107 |
+
+_Only 2 nonstop options found (both Air Canada)._
+
+---
+
+### Top 3 One-Stop Flights — layover ≤ 4 h (ranked by price)
+
+| # | Airline | Route | Layover Airport | Layover | Total Duration | Total (5 pax) |
+|---|---------|-------|-----------------|---------|----------------|---------------|
+| 1 | Korean Air | YYZ → ICN → NRT | Incheon (ICN) | 1h 55min | 19h 25min | CAD 10,796 |
+| 2 | EVA Air | YYZ → TPE → NRT | Taipei (TPE) | 3h 40min | 22h 40min | CAD 11,018 |
+| 3 | Korean Air | YYZ → ICN → HND | Incheon (ICN) | 3h 50min | 21h 10min | CAD 11,032 |
+
+_Next cheapest within the 4h limit (not in top 3): Air Canada/ANA via LAX to HND (2h 37min layover, CAD 12,208), Air Canada/United via ORD to NRT (1h 32min layover, CAD 12,209), United via ORD to NRT (56min layover, CAD 12,694), Delta via DTW to HND (45min layover, CAD 17,248). Excluded from ranking: Air Canada via YUL to NRT (17h 34min overnight layover, CAD 11,391), Air Canada via YUL to NRT (15h 59min overnight layover, CAD 11,646) — both exceed the 4-hour layover limit._
+
+---
+
 ## 2026-07-08
 
 **Route:** Toronto (YYZ) → Tokyo (NRT or HND)

@@ -2,6 +2,47 @@
 
 ---
 
+## 2026-12-05 (run 2)
+
+**Route:** Toronto (YYZ) → Tokyo (NRT or HND)
+**Trip:** Round trip · Depart 2027-03-13 · Return 2027-03-28
+**Passengers:** 4 adults, 1 child
+**Currency:** CAD
+**Source:** SerpAPI Google Flights (stops=1 nonstop query + stops=2 one-or-fewer-stop query)
+
+---
+
+### Best Direct Flight
+
+**Air Canada** · YYZ → NRT (nonstop) · AC 9 · Boeing 777
+Depart 2027-03-13 13:00 → Arrive 2027-03-14 16:30 · 13h 30min
+**Total for 5 passengers: CAD 15,339**
+
+---
+
+### Top 3 Direct Flights (ranked by price)
+
+| # | Airline | Flight | Route | Duration | Total (5 pax) |
+|---|---------|--------|-------|----------|--------------|
+| 1 | Air Canada | AC 9 | YYZ → NRT (nonstop) | 13h 30min | CAD 15,339 |
+| 2 | Air Canada | AC 1 | YYZ → HND (nonstop) | 13h 45min | CAD 19,284 |
+
+_Only 2 nonstop options found (both Air Canada). The stops=1 query returned only AC 1; AC 9 appeared in the stops=2 query. AC 9 is down CAD 670 vs. this morning's run (CAD 16,009)._
+
+---
+
+### Top 3 One-Stop Flights — layover ≤ 4 h (ranked by price)
+
+| # | Airline | Route | Layover Airport | Layover | Total Duration | Total (5 pax) |
+|---|---------|-------|-----------------|---------|----------------|---------------|
+| 1 | EVA Air | YYZ → TPE → NRT | Taipei Taoyuan (TPE) | 1h 45min | 21h 45min | CAD 11,938 |
+| 2 | Air Canada / ANA | YYZ → LAX → HND | Los Angeles (LAX) | 2h 42min | 20h 20min | CAD 12,192 |
+| 3 | Air Canada / ANA | YYZ → SFO → HND | San Francisco (SFO) | 3h 00min | 20h 20min | CAD 13,277 |
+
+_Next cheapest within the 4h limit (not in top 3): United via ORD to NRT (2h 43min layover, CAD 15,929), United via ORD to NRT (55min layover, CAD 16,089), Air Canada/ANA via ORD to NRT (1h 22min layover, CAD 16,799). Excluded from ranking: Air Canada/Jetstar via PVG to NRT (9h 55min layover, CAD 13,373) — exceeds the 4-hour layover limit._
+
+---
+
 ## 2026-12-05
 
 **Route:** Toronto (YYZ) → Tokyo (NRT or HND)

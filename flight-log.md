@@ -2,6 +2,47 @@
 
 ---
 
+## 2026-12-05
+
+**Route:** Toronto (YYZ) → Tokyo (NRT or HND)
+**Trip:** Round trip · Depart 2027-03-13 · Return 2027-03-28
+**Passengers:** 4 adults, 1 child
+**Currency:** CAD
+**Source:** SerpAPI Google Flights (stops=1 nonstop query + stops=2 one-or-fewer-stop queries, NRT + HND)
+
+---
+
+### Best Direct Flight
+
+**Air Canada** · YYZ → NRT (nonstop) · AC 9 · Boeing 777
+Depart 2027-03-13 13:00 → Arrive 2027-03-14 16:30 · 13h 30min
+**Total for 5 passengers: CAD 16,009**
+
+---
+
+### Top 3 Direct Flights (ranked by price)
+
+| # | Airline | Flight | Route | Duration | Total (5 pax) |
+|---|---------|--------|-------|----------|--------------|
+| 1 | Air Canada | AC 9 | YYZ → NRT (nonstop) | 13h 30min | CAD 16,009 |
+| 2 | Air Canada | AC 1 | YYZ → HND (nonstop) | 13h 45min | CAD 19,284 |
+
+_Only 2 nonstop options found (both Air Canada). AC 1 was also quoted at CAD 21,914 in the HND-only query. Direct fares are up sharply (~CAD 4,400) vs. the 2026-07-10 entry._
+
+---
+
+### Top 3 One-Stop Flights — layover ≤ 4 h (ranked by price)
+
+| # | Airline | Route | Layover Airport | Layover | Total Duration | Total (5 pax) |
+|---|---------|-------|-----------------|---------|----------------|---------------|
+| 1 | Air Canada / ANA | YYZ → LAX → HND | Los Angeles (LAX) | 2h 42min | 20h 20min | CAD 12,192 |
+| 2 | American / JAL | YYZ → LGA … JFK → HND | New York (LGA → JFK, airport change) | 3h 31min | 19h 48min | CAD 12,432 |
+| 3 | EVA Air | YYZ → TPE → NRT | Taipei Taoyuan (TPE) | 1h 45min | 21h 45min | CAD 12,700 |
+
+_Note: #2 requires changing airports in New York (LGA to JFK) within the layover. Next cheapest within the 4h limit (not in top 3): Air Canada/ANA via SFO to HND (3h 00min layover, CAD 13,277), Air Canada/ANA via ORD to HND (47min layover, CAD 14,347). Excluded from ranking: EVA Air via TPE/TSA to HND (10h 20min layover with airport change, CAD 12,888), Air Canada/Jetstar via PVG to NRT (9h 55min layover, CAD 13,323), Korean Air via ICN to HND (4h 40min layover, CAD 14,136), Cathay Pacific via HKG to NRT (13h 15min layover, CAD 14,279) — all exceed the 4-hour layover limit._
+
+---
+
 ## 2026-07-10
 
 **Route:** Toronto (YYZ) → Tokyo (NRT or HND)

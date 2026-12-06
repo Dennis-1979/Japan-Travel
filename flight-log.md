@@ -2,6 +2,47 @@
 
 ---
 
+## 2026-12-06
+
+**Route:** Toronto (YYZ) → Tokyo (NRT or HND)
+**Trip:** Round trip · Depart 2027-03-13 · Return 2027-03-28
+**Passengers:** 4 adults, 1 child
+**Currency:** CAD
+**Source:** SerpAPI Google Flights (stops=1 nonstop + stops=2 one-or-fewer-stop queries, NRT and HND separately — the combined NRT,HND query and the NRT nonstop query returned no results today)
+
+---
+
+### Best Direct Flight
+
+**Air Canada** · YYZ → NRT (nonstop) · AC 9 · Boeing 777
+Depart 2027-03-13 13:00 → Arrive 2027-03-14 16:30 · 13h 30min
+**Total for 5 passengers: CAD 15,319**
+
+---
+
+### Top 3 Direct Flights (ranked by price)
+
+| # | Airline | Flight | Route | Duration | Total (5 pax) |
+|---|---------|--------|-------|----------|--------------|
+| 1 | Air Canada | AC 9 | YYZ → NRT (nonstop) | 13h 30min | CAD 15,319 |
+| 2 | Air Canada | AC 1 | YYZ → HND (nonstop) | 13h 45min | CAD 21,914 |
+
+_Only 2 nonstop options found (both Air Canada). AC 9 is down CAD 20 vs. yesterday's run 2 (CAD 15,339); AC 1 is up CAD 2,630 (was CAD 19,284)._
+
+---
+
+### Top 3 One-Stop Flights — layover ≤ 4 h (ranked by price)
+
+| # | Airline | Route | Layover Airport | Layover | Total Duration | Total (5 pax) |
+|---|---------|-------|-----------------|---------|----------------|---------------|
+| 1 | EVA Air | YYZ → TPE → NRT | Taiwan Taoyuan (TPE) | 1h 45min | 21h 45min | CAD 11,938 |
+| 2 | Air Canada / ANA | YYZ → LAX → HND | Los Angeles (LAX) | 2h 42min | 20h 20min | CAD 12,192 |
+| 3 | Air Canada / ANA | YYZ → SFO → HND | San Francisco (SFO) | 3h 00min | 20h 20min | CAD 13,277 |
+
+_Next cheapest within the 4h limit (not in top 3): American/JAL via DFW to HND (1h 43min layover, CAD 13,811), Air Canada/ANA via ORD to NRT (1h 22min layover, CAD 15,409). Excluded — layover over 4 hours: American/JAL via LGA/JFK to HND (12h 01min, CAD 12,432), EVA Air via TPE/TSA to HND (10h 20min, CAD 12,888), American/JAL via ORD to HND (4h 51min, CAD 13,132), Air Canada/Jetstar via PVG to NRT (9h 55min, CAD 13,373), Air Canada via YUL to NRT (12h 34min, CAD 13,737). One-stop prices unchanged from yesterday._
+
+---
+
 ## 2026-12-05 (run 2)
 
 **Route:** Toronto (YYZ) → Tokyo (NRT or HND)

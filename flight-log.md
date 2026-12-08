@@ -24,7 +24,7 @@ _Other qualifying combos: AC 1 out + United UA 882/UA 2496 via ORD back (CAD 9,8
 
 _Didn't qualify: Zipair ZG 19 out (11:05 → NRT 14:30, CAD 1,919 RT) fits the outbound window, but its only return, ZG 20 at NRT 11:10, leaves too early. The cheapest AC 9 round trips (CAD 2,652–2,685) return on Jeju Air 7C 1126/7C 1104 + AC 62 via ICN, leaving NRT 11:50/14:00, before the window opens. Other outbounds missed the window: Korean Air via ICN (arrives HND 23:25), EVA via TPE (leaves 00:15), AC/ANA via LAX/SFO (arrive 15 Mar), AC/ANA via ORD (arrives HND 21:10), AC via YUL (12h 34m layover)._
 
-**Change vs. previous entry (2026-12-07):** target round trip unchanged at CAD 4,137. Cheapest qualifying alternative fell CAD 97 (3,079 → 2,982) thanks to a new AC 6 + AC 429 via YUL fare.
+**Change vs. previous entry (2026-12-07):** target round trip unchanged at CAD 4,137. Cheapest qualifying alternative (AC 9 out + AC 6/AC 429 via YUL back) fell CAD 97, from 3,079 to 2,982.
 
 ---
 

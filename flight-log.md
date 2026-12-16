@@ -2,6 +2,32 @@
 
 ---
 
+## 2026-12-16
+
+**Search:** 1 adult · round trip YYZ ↔ Tokyo (NRT/HND) · Out Sat 13 Mar 2027 · Back Sat 27 Mar 2027 · Economy · CAD · nonstop or 1 stop
+**Source:** SerpAPI Google Flights (fares are the lowest fares shown, usually Standard/Basic; Economy Flex will cost more). The first query returned no results; a retry with caching off 20 seconds later worked.
+
+### TARGET — Air Canada AC 9 out / AC 4 + AC 114 back
+
+- **AC 9 outbound:** shown. YYZ 12:55 → NRT 16:30 (+1), nonstop. Lowest round trip starting with AC 9: CAD 2,403 (was 2,910).
+- **AC 4 + AC 114 return with AC 9:** shown. NRT 18:15 → YVR 11:00, 1h 30m at YVR, YVR 12:30 → YYZ 19:58. **Round-trip price: CAD 3,529.**
+
+### Best qualifying alternatives (by price)
+
+| # | Outbound | Return | Price (CAD) |
+|---|----------|--------|-------------|
+| 1 | Air Canada AC 9 · YYZ 12:55 → NRT 16:30 (+1) · nonstop | Air Canada AC 6 + AC 427 · NRT 18:45 → YUL 18:00, 2h 00m at YUL, YUL 20:00 → YYZ 21:35 · 1 stop | **2,688** |
+| 2 | Air Canada AC 1 · YYZ 12:50 → HND 16:40 (+1) · nonstop | Air Canada AC 2 · HND 18:50 → YYZ 18:00 · nonstop | **3,749** |
+| 3 | Air Canada AC 9 · YYZ 12:55 → NRT 16:30 (+1) · nonstop | United UA 868 + UA 2496 · NRT 18:00 → ORD 15:50, 2h 29m at ORD, ORD 18:19 → YYZ 21:15 · 1 stop | **9,776** |
+
+_Other qualifying combos: AC 1 out + United UA 882/UA 2496 via ORD back, HND 18:20 → YYZ 21:15, 2h 09m at ORD (CAD 9,824); AC 1 out + ANA NH 116/AC 118 via YVR back, HND 21:50 → YYZ 23:45, 1h 30m at YVR (CAD 10,202)._
+
+_Didn't qualify: AC 9 out + Jeju Air 7C 1104/AC 62 via ICN back (CAD 2,403) leaves NRT 14:00, 15 minutes before the return window opens. Zipair ZG 19 out (11:05 → NRT 14:30, CAD 2,110 RT) fits the outbound window, but its only return, ZG 20 at NRT 11:10, leaves too early (also offered with AC 9 out for CAD 2,658). AC 6 + AC 7883 via YUL has an 11h overnight layover (CAD 2,686). AC 1 + NH 112/AC 502 via ORD leaves HND 10:25 (too early; CAD 9,815). Other outbounds missed the window: EVA BR 35/BR 184 via TPE (departs YYZ 00:15; CAD 2,778), AC/ANA via LAX/SFO (arrive 15 Mar), AC/United via EWR (12h 08m layover, arrives 15 Mar), AC via YUL (12h 31m layover), AC/ANA via ORD (arrives HND 21:10). Korean Air via ICN no longer listed._
+
+**Change vs. previous entry (2026-12-15):** target round trip **down CAD 759**, from 4,288 to 3,529. AC 9 + AC 6/AC 427 via YUL down CAD 759, from 3,447 to 2,688, and still the cheapest qualifying round trip. AC 1/AC 2 nonstop pair unchanged at 3,749. AC 9 + United via ORD unchanged at 9,776; AC 1 + United via ORD unchanged at 9,824. Cheapest AC 9 starting fare down from 2,910 to 2,403; Zipair round trip 2,110 (was 2,109).
+
+---
+
 ## 2026-12-15
 
 **Search:** 1 adult · round trip YYZ ↔ Tokyo (NRT/HND) · Out Sat 13 Mar 2027 · Back Sat 27 Mar 2027 · Economy · CAD · nonstop or 1 stop
